@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,100:292929&height=210&section=header&text=ELIAS%20BUILD&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=37&desc=SOFTWARE%20DEVELOPER%20FROM%20IRAQ&descSize=17&descAlignY=59" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,100:292929&height=210&section=header&text=ELIAS%20BUILD&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=37&desc=SOFTWARE%20DEVELOPER&descSize=17&descAlignY=59" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=3000&pause=1000&color=EAEAEA&center=true&vCenter=true&width=620&height=65&lines=React+Native+%26+Next.js+Developer;I+build+apps+and+modern+websites;Design.+Develop.+Deploy." />

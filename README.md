@@ -22,7 +22,7 @@
 
 ## About Me
 
-I'm **Elias**, a Computer Engineering student and developer based in **Iraq**.
+I'm **Elias**, a Computer Engineering student and developer.
 
 I create practical mobile apps and polished web experiences, with a focus on usability, performance, and clean interfaces.
 
@@ -57,7 +57,6 @@ I create practical mobile apps and polished web experiences, with a focus on usa
 
 ---
 
-## Contribution Animation
 
 <div align="center">
 

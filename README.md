@@ -70,11 +70,7 @@ I create practical mobile apps and polished web experiences, with a focus on usa
     media="(prefers-color-scheme: light)"
     srcset="https://raw.githubusercontent.com/Sir-FlexHere/Sir-FlexHere/output/github-snake.svg"
   />
-  <img
-    alt="GitHub Snake Animation"
-    src="https://raw.githubusercontent.com/Sir-FlexHere/Sir-FlexHere/output/github-snake.svg"
-    width="100%"
-  />
+
 </picture>
 
 </div>
